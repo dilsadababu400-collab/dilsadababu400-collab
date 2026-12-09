@@ -17,7 +17,7 @@ I'm an aspiring IT professional from Nepal interested in building practical soft
 - **Database:** Firebase Realtime Database, Room Database
 - **IoT:** NodeMCU ESP8266, PIR Sensor, LDR, Relay Module
 - **Networking:** IP Addressing, LAN, VLAN, Cisco Packet Tracer (learning)
-- **AI Tools:** Gemini AI, Antigravity
+- **AI Tools:** Gemini AI, Antigravity.
 
 ## 🚀 Projects
 
